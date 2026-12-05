@@ -1,4 +1,4 @@
-"""Fridge Raid Breakfast entry: The 7 A.M. Power Pan.
+"""Fridge Raid Breakfast entry: The 8-Minute Green Egg Toast.
 
 The recipe text below is fixed and must be emitted word for word, so it
 lives in a single constant that both the file writer and stdout use.
@@ -6,13 +6,14 @@ lives in a single constant that both the file writer and stdout use.
 import os
 from pathlib import Path
 
-RECIPE = """THE 7 A.M. POWER PAN (10 minutes, about 19 g protein)
-You need: 2 eggs, 1 slice of bread, half a cup of frozen mixed veg, 2 big spoons of yogurt, salt, pepper, chilli flakes.
-1. Pan on medium heat, a little oil. Frozen veg straight in, 3 minutes, until soft and the water is gone.
-2. Beat the eggs with the yogurt, salt and pepper. Pour over the veg.
-3. Push the eggs gently with a spoon for 2 minutes until just set and still soft on top.
-4. Toast the bread while the eggs cook. Slide the eggs onto the toast, chilli flakes over.
-Why it works: the yogurt makes the eggs taste richer and adds protein; frozen veg means nothing to chop at 7 a.m.
+RECIPE = """THE 8-MINUTE GREEN EGG TOAST (serves 1, about 24 g protein)
+You need: 2 eggs, 1 thick slice of bread, 60 g frozen peas, 3 tbsp Greek yogurt, 1 tsp oil or a knob of butter, salt, black pepper, chilli flakes if you have them.
+1. Peas into a dry frying pan on medium heat with 2 tbsp water; 2 minutes, until bright green and hot. Tip onto a plate.
+2. Same pan: oil in, bread in. Fry 1 minute per side until golden, then push it to the edge of the pan.
+3. Crack both eggs into the empty side of the pan. Lid on if you have one; 2 to 3 minutes, until the whites are set and the yolks still wobble.
+4. Slide the toast onto a plate, eggs on top, peas over everything, yogurt in three spoonfuls.
+5. Salt, plenty of pepper, chilli flakes. Eat standing at the counter, like everyone does.
+Protein: eggs about 12 g, yogurt 5 g, peas 3 g, bread 4 g - about 24 g in total. One pan, no chopping, nothing to buy.
 """
 
 OUTPUT_FILE = "entry.txt"
